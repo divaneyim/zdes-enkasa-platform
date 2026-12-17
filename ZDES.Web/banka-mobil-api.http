@@ -1,0 +1,56 @@
+@baseUrl = http://localhost:5000
+
+### 1. Mobil Bankacılık Giriş (POST /api/banka/giris)
+POST {{baseUrl}}/api/banka/giris
+Content-Type: application/json
+
+{
+  "tcNo": "12345678901",
+  "parola": "584920"
+}
+
+### 2. Mobil Varlıklar ve Kartlar Özeti (GET /api/banka/varliklar)
+GET {{baseUrl}}/api/banka/varliklar?musteriId=1
+
+### 3. 7/24 FAST Para Transferi (POST /api/banka/fast-transfer)
+POST {{baseUrl}}/api/banka/fast-transfer
+Content-Type: application/json
+
+{
+  "gonderenMusteriId": 1,
+  "aliciHesapNo": "200002",
+  "tutar": 500.00,
+  "aciklama": "FAST Akşam Yemeği Payı"
+}
+
+### 4. Kredi Kartı Borcu Ödeme (POST /api/banka/kart-borcu-ode)
+POST {{baseUrl}}/api/banka/kart-borcu-ode
+Content-Type: application/json
+
+{
+  "musteriId": 1,
+  "tutar": 1000.00
+}
+
+### 5. Geriye Dönük Uyumluluk: Web Hesap Özeti (GET /api/banka/hesap-ozeti)
+GET {{baseUrl}}/api/banka/hesap-ozeti?musteriId=1
+
+### 6. Geriye Dönük Uyumluluk: Web Havale (POST /api/banka/havale)
+POST {{baseUrl}}/api/banka/havale
+Content-Type: application/json
+
+{
+  "musteriId": 1,
+  "aliciHesapNo": "100002",
+  "tutar": 250.00,
+  "aciklama": "Web Test Transfer"
+}
+
+### 7. Geriye Dönük Uyumluluk: Web Kart Borç Öde (POST /api/banka/kart-borc-ode)
+POST {{baseUrl}}/api/banka/kart-borc-ode
+Content-Type: application/json
+
+{
+  "musteriId": 1,
+  "tutar": 500.00
+}

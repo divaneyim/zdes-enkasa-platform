@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>ZDES — Resmi Online Teknoloji Mağazası</title>
+    <meta name="description" content="ZDES resmi online teknoloji mağazası. ZPhone 16 Pro, ZBook Pro, ZPad Ultra, ZWatch Ultra ve ZPods Pro modellerini Enkasa ve Enkasa Pay 3D Secure 2.0 güvencesiyle satın alın.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233730a3'/%3E%3Cpath d='M18 19h28v6.5L27.5 39.5H46V46H18v-6.5L36.5 25.5H18V19z' fill='%23ffffff'/%3E%3C/svg%3E">
+    <meta name="theme-color" content="#090d16">
+    <link rel="stylesheet" href="/css/tokens.css">
+    <link rel="stylesheet" href="/css/store.css">
+</head>
+<body>
+    <a href="#mainContent" class="skip-link">Ana içeriğe atla</a>
+
+    <!-- Development-Only Enkasa Pay SMS Push Notification Banner -->
+    <div id="devSmsPush" class="dev-sms-push-banner" role="status" aria-live="polite" aria-hidden="true">
+        <div class="push-app-icon" aria-hidden="true">E</div>
+        <div class="push-content">
+            <div class="push-header-row">
+                <span class="push-app-title">ENKASA PAY 3D SECURE SMS (GELİŞTİRME)</span>
+                <span class="push-time">Şimdi</span>
+            </div>
+            <div id="pushMessageText" class="push-message"></div>
+        </div>
+        <button type="button" id="btnPasteSmsOtp" class="push-paste-btn">Kodu Yapıştır</button>
+    </div>
+
+    <!-- Global Navigation Bar -->
+    <header class="store-global-nav">
+        <div class="store-nav-container">
+            <a href="/" class="store-brand-link" data-nav-home="true" aria-label="ZDES Ana Sayfa">
+                <svg class="store-brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+                    <rect width="64" height="64" rx="16" fill="#3730a3"></rect>
+                    <path d="M18 19h28v6.5L27.5 39.5H46V46H18v-6.5L36.5 25.5H18V19z" fill="#ffffff"></path>
+                </svg>
+                <span>ZDES</span>
+            </a>
+
+            <nav aria-label="Ana kategori menüsü">
+                <ul class="store-nav-links">
+                    <li><a href="/#store" class="active" data-nav-category="Tümü">Mağaza</a></li>
+                    <li><a href="/#store" data-nav-category="Telefon">Telefon</a></li>
+                    <li class="desktop-only"><a href="/#store" data-nav-category="Bilgisayar">Bilgisayar</a></li>
+                    <li class="desktop-only"><a href="/#store" data-nav-category="Tablet">Tablet</a></li>
+                    <li class="desktop-only"><a href="/#store" data-nav-category="Saat">Saat</a></li>
+                    <li class="desktop-only"><a href="/#store" data-nav-category="Ses">Ses</a></li>
+                    <li><button type="button" id="btnOpenOrdersNav">Siparişlerim</button></li>
+                </ul>
+            </nav>
+
+            <div class="store-nav-actions">
+                <button type="button" id="btnOpenBagNav" class="store-nav-bag-btn" aria-label="Alışveriş sepetini aç">
+                    <svg viewBox="0 0 16 16" aria-hidden="true">
+                        <path d="M14 5h-2V3a3 3 0 0 0-6 0v2H4a1 1 0 0 0-1 1v8a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V6a1 1 0 0 0-1-1zM7 3a2 2 0 0 1 4 0v2H7V3zm6 10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6h2v1a1 1 0 0 0 2 0V6h4v1a1 1 0 0 0 2 0V6h2v7z"/>
+                    </svg>
+                    <span>Sepet</span>
+                    <span id="bagBadgeCount" class="store-bag-badge empty">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Enkasa & Enkasa Pay Announcement Ribbon -->
+    <div class="zdes-ribbon">
+        <span>Tüm siparişlerde <strong>Enkasa Kart Combo</strong> ile 9 aya varan vade farksız taksit veya Enkasa Kart Debit ile anında tek çekim.</span>
+        <a href="/#store" data-nav-category="Tümü">Alışverişe Başla &rsaquo;</a>
+    </div>
+
+    <!-- Main Dynamic View Container -->
+    <div id="mainContent">
+        <!-- HOME VIEW: Hero + Store Catalog -->
+        <div id="homeView">
+            <section class="store-hero" aria-labelledby="heroHeadline">
+                <div class="store-hero-inner">
+                    <div>
+                        <span class="hero-eyebrow">ZDES Amiral Gemisi · Enkasa Pay 3D Secure 2.0</span>
+                        <h1 id="heroHeadline" class="store-hero-headline">ZPhone 16 Pro</h1>
+                        <p class="store-hero-subhead">Titanyum gövde. Yeni nesil performans. Stüdyo kalitesinde kamera.</p>
+                        <p class="store-hero-price">
+                            <strong class="tabular-nums">75.999,00 TL</strong>&apos;den başlayan fiyatlarla veya
+                            <strong class="tabular-nums">8.444,33 TL/ay</strong> (9 taksit) imkânıyla.
+                        </p>
+                        <div class="store-hero-actions">
+                            <a href="/urun/zphone-16-pro" class="btn-hero-primary" data-product-link="zphone-16-pro">Ürünü İncele</a>
+                            <button type="button" id="btnHeroExpressBuy" class="btn-hero-ghost">Hemen Satın Al</button>
+                            <a href="/#store" class="btn-hero-ghost" data-nav-category="Tümü">Tüm Modeller &darr;</a>
+                        </div>
+                    </div>
+                    <div class="store-hero-visual">
+                        <a href="/urun/zphone-16-pro" class="store-hero-visual-link" data-product-link="zphone-16-pro" aria-label="ZPhone 16 Pro detay sayfasına git">
+                            <img src="/images/products/zphone-16-pro-col.svg" alt="ZPhone 16 Pro Çöl Titanyum">
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <main id="store" class="store-main-content">
+                <div class="store-section-header">
+                    <h2 class="store-title">En yeni ZDES ürünleri.</h2>
+                    <p class="store-subtitle">Enkasa &amp; Enkasa Pay Sanal POS 3D Secure 2.0 altyapısıyla güvenle sipariş verin.</p>
+                </div>
+
+                <!-- Category Filter Pills -->
+                <div class="category-pills-bar" role="group" aria-label="Kategori filtresi">
+                    <button type="button" class="category-pill active" data-category-pill="Tümü" aria-pressed="true">Tümü</button>
+                    <button type="button" class="category-pill" data-category-pill="Telefon" aria-pressed="false">Telefon</button>
+                    <button type="button" class="category-pill" data-category-pill="Bilgisayar" aria-pressed="false">Bilgisayar</button>
+                    <button type="button" class="category-pill" data-category-pill="Tablet" aria-pressed="false">Tablet</button>
+                    <button type="button" class="category-pill" data-category-pill="Saat" aria-pressed="false">Saat</button>
+                    <button type="button" class="category-pill" data-category-pill="Ses" aria-pressed="false">Ses</button>
+                </div>
+
+                <!-- Product Grid -->
+                <div id="productGrid" class="product-grid" aria-live="polite"></div>
+            </main>
+        </div>
+
+        <!-- DEDICATED PRODUCT DETAIL PAGE VIEW (/urun/{id}) -->
+        <main id="productDetailView" class="pdp-view" hidden aria-live="polite"></main>
+    </div>
+
+    <!-- Global Footer -->
+    <footer class="store-footer">
+        <div class="store-footer-inner">
+            <div>
+                <strong>ZDES Teknoloji A.Ş.</strong> — Enkasa Pay 3D Secure 2.0 Resmi Teknoloji Mağazası
+            </div>
+            <div>
+                © 2026 ZDES &amp; Enkasa. Çift taraflı muhasebe ve sunucu doğrulamalı fiyat güvencesi.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shopping Bag Slide-Over Drawer -->
+    <div id="bagDrawerOverlay" class="bag-drawer-overlay" role="dialog" aria-modal="true" aria-labelledby="bagDrawerTitle" aria-hidden="true">
+        <div class="bag-drawer-panel">
+            <div class="bag-drawer-header">
+                <h2 id="bagDrawerTitle" class="bag-drawer-title">Sepetinizdeki Ürünler</h2>
+                <button type="button" id="btnCloseBag" class="icon-close-btn" aria-label="Sepeti kapat">&times;</button>
+            </div>
+
+            <div id="bagItemsList" class="bag-items-list"></div>
+
+            <div class="bag-summary-panel">
+                <div class="summary-row">
+                    <span>Ara Toplam (KDV Hariç)</span>
+                    <span id="bagSubtotalText">0,00 TL</span>
+                </div>
+                <div class="summary-row">
+                    <span>KDV (%20 Dahil)</span>
+                    <span id="bagVatText">0,00 TL</span>
+                </div>
+                <div class="summary-row">
+                    <span>Gönderim</span>
+                    <span class="badge-free-shipping">Ücretsiz Standart Teslimat</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Genel Toplam</span>
+                    <span id="bagTotalText">0,00 TL</span>
+                </div>
+                <button type="button" id="btnProceedCheckout" class="btn-primary" style="width:100%; margin-top:8px;">
+                    Ödeme Adımına Geç
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Overlay -->
+    <div id="checkoutViewOverlay" class="checkout-view-overlay" role="dialog" aria-modal="true" aria-labelledby="checkoutModalTitle" aria-hidden="true">
+        <header class="checkout-top-header">
+            <div class="checkout-brand-title">
+                <svg class="store-brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+                    <rect width="64" height="64" rx="16" fill="#065f46"></rect>
+                    <path d="M18 19h28v6.5L27.5 39.5H46V46H18v-6.5L36.5 25.5H18V19z" fill="#ffffff"></path>
+                </svg>
+                <h2 id="checkoutModalTitle" style="font-size:17px;">ZDES — Enkasa Pay 3D Secure Ödeme</h2>
+                <span id="checkoutModeBadge" class="checkout-mode-badge">Sepet Ödemesi</span>
+            </div>
+            <button type="button" id="btnCloseCheckout" class="icon-close-btn" aria-label="Ödeme ekranını kapat">&times;</button>
+        </header>
+
+        <div class="checkout-main-container">
+            <div>
+                <!-- Step 1: Shipping -->
+                <section class="checkout-section-card" aria-labelledby="stepShippingTitle">
+                    <h3 id="stepShippingTitle" class="section-step-title">
+                        <span class="step-number-bubble" aria-hidden="true">1</span>
+                        <span>Teslimat ve İletişim Bilgileri</span>
+                    </h3>
+                    <div class="form-grid-2">
+                        <div class="input-group">
+                            <label for="checkoutFullName" class="input-label">Teslim Alacak Kişi (Ad Soyad)</label>
+                            <input id="checkoutFullName" name="fullName" type="text" class="form-input" autocomplete="name" value="Can Demir" placeholder="Ad Soyad">
+                        </div>
+                        <div class="input-group">
+                            <label for="checkoutPhone" class="input-label">İletişim Telefonu</label>
+                            <input id="checkoutPhone" name="phone" type="tel" class="form-input" autocomplete="tel" value="0532 999 88 77" placeholder="05XX XXX XX XX">
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label for="checkoutEmail" class="input-label">E-Posta Adresi (Fatura ve Dekont için)</label>
+                        <input id="checkoutEmail" name="email" type="email" class="form-input" autocomplete="email" value="can.demir@enkasa.com" placeholder="ornek@enkasa.com">
+                    </div>
+                    <div class="form-grid-2">
+                        <div class="input-group">
+                            <label for="checkoutCity" class="input-label">Şehir / İlçe</label>
+                            <input id="checkoutCity" name="city" type="text" class="form-input" value="İstanbul / Kadıköy">
+                        </div>
+                        <div class="input-group">
+                            <label for="checkoutZip" class="input-label">Posta Kodu</label>
+                            <input id="checkoutZip" name="zip" type="text" class="form-input" autocomplete="postal-code" value="34710">
+                        </div>
+                    </div>
+                    <div class="input-group" style="margin-bottom:0;">
+                        <label for="checkoutAddress" class="input-label">Açık Teslimat Adresi</label>
+                        <input id="checkoutAddress" name="address" type="text" class="form-input" autocomplete="street-address" value="Moda Caddesi No:42, Kadıköy / İstanbul">
+                    </div>
+                </section>
+
+                <!-- Step 2: Payment -->
+                <section class="checkout-section-card" aria-labelledby="stepPaymentTitle">
+                    <h3 id="stepPaymentTitle" class="section-step-title">
+                        <span class="step-number-bubble" aria-hidden="true">2</span>
+                        <span>Ödeme Yöntemi: Enkasa &amp; Enkasa Pay Sanal POS</span>
+                    </h3>
+
+                    <!-- Opt-in Demo Helper (Never auto-overwrites user inputs!) -->
+                    <div class="demo-helper-box">
+                        <div class="demo-helper-title">Geliştirme / Demo Yardımcı Kartları (İsteğe Bağlı)</div>
+                        <div class="chips-row">
+                            <button type="button" id="btnFillDemoCredit" class="card-fill-chip">
+                                Demo Kart Bilgisi Doldur (Combo Kredi)
+                            </button>
+                            <button type="button" id="btnFillDemoDebit" class="card-fill-chip">
+                                Demo Kart Bilgisi Doldur (Banka / Debit)
+                            </button>
+                            <button type="button" id="btnClearCardForm" class="card-fill-chip">
+                                Alanları Temizle
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card-type-badge-container" aria-live="polite">
+                        <div id="cardBadge" class="card-detection-badge badge-enkasa-combo" style="display:none;"></div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="cardInputNumber" class="input-label">Kart Numarası (16 Hane)</label>
+                        <input id="cardInputNumber" name="cardNumber" type="text" inputmode="numeric" autocomplete="cc-number" class="form-input tabular-nums" placeholder="9999 0000 0000 0004" maxlength="19">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="cardInputHolder" class="input-label">Kart Üzerindeki İsim</label>
+                        <input id="cardInputHolder" name="cardHolder" type="text" autocomplete="cc-name" class="form-input" placeholder="AD SOYAD">
+                    </div>
+
+                    <div class="form-grid-2">
+                        <div class="input-group">
+                            <label for="cardInputExpiry" class="input-label">Son Kullanma Tarihi (AA/YY)</label>
+                            <input id="cardInputExpiry" name="cardExpiry" type="text" inputmode="numeric" autocomplete="cc-exp" class="form-input tabular-nums" placeholder="12/30" maxlength="5">
+                        </div>
+                        <div class="input-group">
+                            <label for="cardInputCvv" class="input-label">Güvenlik Kodu (CVV)</label>
+                            <input id="cardInputCvv" name="cardCvv" type="password" inputmode="numeric" autocomplete="cc-csc" class="form-input tabular-nums" placeholder="•••" maxlength="3">
+                        </div>
+                    </div>
+
+                    <!-- Installment Selector (9999 Combo Credit Cards) -->
+                    <div id="installmentBox" class="installment-selector-box">
+                        <div class="installment-title">Enkasa Kart Combo Taksit Seçenekleri (1 / 3 / 6 / 9):</div>
+                        <div id="installmentGrid" class="installment-options-grid" role="group" aria-label="Taksit seçenekleri"></div>
+                    </div>
+
+                    <button type="button" id="btnStart3DS" class="btn-bank">
+                        Enkasa Pay 3D Secure ile Güvenli Öde
+                    </button>
+                </section>
+            </div>
+
+            <!-- Right Column: Server-Verified Order Summary -->
+            <aside>
+                <div class="checkout-section-card order-summary-sticky">
+                    <h3 style="font-size:18px; font-weight:700; margin-bottom:16px;">Sipariş Özeti</h3>
+                    <div id="checkoutSummaryItems" style="display:flex; flex-direction:column; gap:12px; margin-bottom:16px;"></div>
+                    <div style="border-top:1px solid var(--color-border-subtle); padding-top:14px; display:flex; flex-direction:column; gap:8px;">
+                        <div class="summary-row">
+                            <span>Ara Toplam (KDV Hariç)</span>
+                            <span id="checkoutSubtotal">0,00 TL</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>KDV (%20 Dahil)</span>
+                            <span id="checkoutVat">0,00 TL</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Kargo</span>
+                            <span class="badge-free-shipping">Ücretsiz</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Seçilen Taksit</span>
+                            <span id="checkoutInstallmentText">Tek Çekim</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Ödenecek Tutar</span>
+                            <span id="checkoutTotal" style="color:var(--color-accent); font-size:22px;">0,00 TL</span>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <!-- 3D Secure 2.0 Verification Modal -->
+    <div id="modal3DS" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal3dsTitle" aria-hidden="true">
+        <div class="modal-card">
+            <div class="enkasapay-3ds-header">
+                <div class="enkasapay-3ds-logo-group">
+                    <div class="enkasapay-emblem" aria-hidden="true">EK</div>
+                    <div>
+                        <h2 id="modal3dsTitle" class="enkasapay-bank-name">ENKASA</h2>
+                        <span class="enkasapay-3ds-tag">ENKASA PAY 3D SECURE 2.0 DOĞRULAMA</span>
+                    </div>
+                </div>
+                <button type="button" id="btnClose3DS" class="icon-close-btn" aria-label="3D Secure penceresini kapat">&times;</button>
+            </div>
+
+            <div class="modal-3ds-body">
+                <div class="tx-info-box">
+                    <div class="tx-info-row">
+                        <span class="tx-info-label">İşyeri</span>
+                        <span class="tx-info-val">ZDES Online Mağaza</span>
+                    </div>
+                    <div class="tx-info-row">
+                        <span class="tx-info-label">İşlem Tutarı</span>
+                        <span id="modal3dsAmount" class="tx-info-val" style="color:var(--color-bank-primary);">0,00 TL</span>
+                    </div>
+                    <div class="tx-info-row">
+                        <span class="tx-info-label">Taksit</span>
+                        <span id="modal3dsInstallment" class="tx-info-val">Tek Çekim</span>
+                    </div>
+                    <div class="tx-info-row">
+                        <span class="tx-info-label">Maskeli Telefon</span>
+                        <span id="modal3dsPhone" class="tx-info-val">05** *** ** **</span>
+                    </div>
+                </div>
+
+                <p id="otpInstructionText" style="font-size:14px; color:var(--color-text-muted); text-align:center;">
+                    Telefonunuza SMS ile gönderilen 6 haneli doğrulama kodunu giriniz:
+                </p>
+
+                <div class="otp-inputs-row" role="group" aria-label="6 haneli 3D Secure SMS doğrulama kodu">
+                    <input type="text" inputmode="numeric" class="otp-digit-box" maxlength="1" aria-label="SMS kodu 1. hane">
+                    <input type="text" inputmode="numeric" class="otp-digit-box" maxlength="1" aria-label="SMS kodu 2. hane">
+                    <input type="text" inputmode="numeric" class="otp-digit-box" maxlength="1" aria-label="SMS kodu 3. hane">
+                    <input type="text" inputmode="numeric" class="otp-digit-box" maxlength="1" aria-label="SMS kodu 4. hane">
+                    <input type="text" inputmode="numeric" class="otp-digit-box" maxlength="1" aria-label="SMS kodu 5. hane">
+                    <input type="text" inputmode="numeric" class="otp-digit-box" maxlength="1" aria-label="SMS kodu 6. hane">
+                </div>
+
+                <div class="countdown-bar-container" aria-hidden="true">
+                    <div id="countdownBar" class="countdown-bar-fill"></div>
+                </div>
+                <div class="tx-info-row" style="font-size:13px; color:var(--color-text-muted);">
+                    <span id="countdownText">Kalan Süre: 180 sn</span>
+                    <span id="attemptsText">Kalan Hak: 3</span>
+                </div>
+
+                <button type="button" id="btnVerify3DS" class="btn-bank">
+                    Onayla ve Tahsil Et
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order Confirmation & Official POS Receipt Modal -->
+    <div id="orderSuccessModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="orderSuccessTitle" aria-hidden="true">
+        <div class="modal-card wide">
+            <div class="order-success-card">
+                <div class="success-checkmark-circle" aria-hidden="true">&#10003;</div>
+                <h2 id="orderSuccessTitle" style="font-size:24px; font-weight:700; margin-bottom:8px;">Teşekkürler, Siparişiniz Alındı</h2>
+                <p style="font-size:14px; color:var(--color-text-muted); margin-bottom:16px;">
+                    Enkasa Pay Sanal POS üzerinden çift taraflı muhasebe mutabakatı ile ödemeniz başarıyla tahsil edilmiştir.
+                </p>
+
+                <div class="receipt-slip-box">
+                    <div class="receipt-row">
+                        <span class="receipt-label">Sipariş Referansı:</span>
+                        <strong id="receiptOrderNo" class="tabular-nums">-</strong>
+                    </div>
+                    <div class="receipt-row">
+                        <span class="receipt-label">Enkasa Pay POS Dekont No:</span>
+                        <strong id="receiptDekontNo" class="tabular-nums" style="color:var(--color-accent);">-</strong>
+                    </div>
+                    <div class="receipt-row">
+                        <span class="receipt-label">Ödeme Kaynağı:</span>
+                        <span id="receiptPaymentSource" class="badge-free-shipping">-</span>
+                    </div>
+                    <div class="receipt-row">
+                        <span class="receipt-label">Taksit Planı:</span>
+                        <strong id="receiptInstallment">Tek Çekim</strong>
+                    </div>
+                    <div class="receipt-row">
+                        <span class="receipt-label">Tahsil Edilen Tutar:</span>
+                        <strong id="receiptAmount" class="tabular-nums" style="font-size:16px;">0,00 TL</strong>
+                    </div>
+                    <div class="receipt-row">
+                        <span class="receipt-label">İşlem Zamanı:</span>
+                        <span id="receiptDate" class="tabular-nums">-</span>
+                    </div>
+                </div>
+
+                <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+                    <button type="button" id="btnContinueShopping" class="btn-primary">Alışverişe Devam Et</button>
+                    <button type="button" id="btnRefundOrder" class="btn-danger-outline">
+                        Siparişi İptal / İade Et
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Orders History Modal -->
+    <div id="ordersModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="ordersModalTitle" aria-hidden="true">
+        <div class="modal-card wide">
+            <div class="bag-drawer-header">
+                <h2 id="ordersModalTitle" class="bag-drawer-title">Sipariş Geçmişim</h2>
+                <button type="button" id="btnCloseOrders" class="icon-close-btn" aria-label="Sipariş geçmişini kapat">&times;</button>
+            </div>
+            <div id="ordersListContainer" class="orders-list-body"></div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="/js/app.js" defer></script>
+</body>
+</html>

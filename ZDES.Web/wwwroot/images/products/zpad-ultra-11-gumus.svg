@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="ZPad Ultra 11 inç Gümüş">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="48%" r="54%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#f3f4f6"/>
+      <stop offset="100%" stop-color="#e5e7eb"/>
+    </radialGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#111216" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#111216" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#111216" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="padFrameSilver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#d7dbe2"/>
+      <stop offset="100%" stop-color="#b2b7c2"/>
+    </linearGradient>
+    <linearGradient id="oledGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="35%" stop-color="#1d4ed8"/>
+      <stop offset="70%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="pencilGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#e5e7eb"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="glassSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bgGlow)"/>
+  <ellipse cx="400" cy="655" rx="260" ry="26" fill="url(#floorShadow)"/>
+
+  <g transform="translate(210, 148)">
+    <rect x="0" y="0" width="350" height="16" rx="8" fill="url(#pencilGrad)" stroke="#cbd5e1" stroke-width="1"/>
+    <polygon points="350,2 374,8 350,14" fill="#d1d5db"/>
+    <polygon points="366,6 374,8 366,10" fill="#475569"/>
+  </g>
+
+  <rect x="148" y="176" width="528" height="412" rx="30" fill="#c1c6d0"/>
+
+  <rect x="122" y="170" width="540" height="422" rx="30" fill="url(#padFrameSilver)" stroke="#aeb4bf" stroke-width="1.5"/>
+  <rect x="130" y="178" width="524" height="406" rx="24" fill="#090a0e"/>
+
+  <rect x="144" y="192" width="496" height="378" rx="14" fill="url(#oledGrad)"/>
+  <path d="M144,340 C260,210 380,450 640,260 L640,570 L144,570 Z" fill="#67e8f9" fill-opacity="0.28"/>
+  <path d="M144,440 C290,320 460,480 640,360 L640,570 L144,570 Z" fill="#818cf8" fill-opacity="0.24"/>
+  <circle cx="480" cy="295" r="78" fill="#fef08a" fill-opacity="0.18"/>
+
+  <circle cx="392" cy="185" r="3.5" fill="#1e293b"/>
+  <circle cx="406" cy="185" r="2" fill="#172030"/>
+
+  <polygon points="144,192 420,192 250,570 144,570" fill="url(#glassSheen)"/>
+</svg>

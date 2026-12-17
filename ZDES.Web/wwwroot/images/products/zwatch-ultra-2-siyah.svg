@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="ZWatch Ultra Titanyum Siyah">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#f3f4f6"/>
+      <stop offset="100%" stop-color="#e5e7eb"/>
+    </radialGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#090a0d" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#090a0d" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#090a0d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bandSiyah" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1b1d22"/>
+      <stop offset="50%" stop-color="#2c2f36"/>
+      <stop offset="100%" stop-color="#17191e"/>
+    </linearGradient>
+    <linearGradient id="caseSiyah" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#454954"/>
+      <stop offset="45%" stop-color="#212329"/>
+      <stop offset="100%" stop-color="#0e1014"/>
+    </linearGradient>
+    <linearGradient id="bezelSiyah" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#515663"/>
+      <stop offset="100%" stop-color="#1b1d23"/>
+    </linearGradient>
+    <linearGradient id="glassSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bgGlow)"/>
+  <ellipse cx="400" cy="722" rx="165" ry="22" fill="url(#floorShadow)"/>
+
+  <!-- Top Ocean/Trail Loop Strap -->
+  <g>
+    <path d="M312,86 Q400,72 488,86 L496,210 L304,210 Z" fill="url(#bandSiyah)" stroke="#121317" stroke-width="1.5"/>
+    <!-- Tubular strap ribs -->
+    <g stroke="#393d47" stroke-width="3" stroke-linecap="round">
+      <line x1="316" y1="108" x2="484" y2="108"/>
+      <line x1="314" y1="128" x2="486" y2="128"/>
+      <line x1="312" y1="148" x2="488" y2="148"/>
+      <line x1="310" y1="168" x2="490" y2="168"/>
+      <line x1="308" y1="188" x2="492" y2="188"/>
+    </g>
+    <!-- Titanium Lug -->
+    <rect x="306" y="196" width="188" height="22" rx="6" fill="#2c2f38" stroke="#4d525f" stroke-width="1"/>
+  </g>
+
+  <!-- Bottom Ocean/Trail Loop Strap -->
+  <g>
+    <path d="M304,590 L496,590 L488,698 Q400,714 312,698 Z" fill="url(#bandSiyah)" stroke="#121317" stroke-width="1.5"/>
+    <g stroke="#393d47" stroke-width="3" stroke-linecap="round">
+      <line x1="308" y1="612" x2="492" y2="612"/>
+      <line x1="310" y1="632" x2="490" y2="632"/>
+      <line x1="312" y1="652" x2="488" y2="652"/>
+      <line x1="314" y1="672" x2="486" y2="672"/>
+      <line x1="316" y1="690" x2="484" y2="690"/>
+    </g>
+    <!-- Titanium Buckle Loop -->
+    <rect x="306" y="582" width="188" height="22" rx="6" fill="#2c2f38" stroke="#4d525f" stroke-width="1"/>
+    <rect x="368" y="646" width="64" height="14" rx="5" fill="#202228" stroke="#595e6c" stroke-width="2"/>
+  </g>
+
+  <!-- Left Action Button (International Orange) -->
+  <rect x="242" y="348" width="14" height="84" rx="6" fill="#ff6a1a" stroke="#c84b08" stroke-width="1.5"/>
+
+  <!-- Right Protective Guard, Digital Crown & Side Button -->
+  <path d="M538,272 L560,282 Q572,288 572,306 L572,488 Q572,504 560,510 L538,518 Z" fill="#23262d" stroke="#464b56" stroke-width="1.2"/>
+  <!-- Ridged Digital Crown -->
+  <rect x="556" y="302" width="24" height="72" rx="8" fill="#323640" stroke="#5a606e" stroke-width="1.5"/>
+  <rect x="556" y="333" width="24" height="9" fill="#ff6a1a"/>
+  <g stroke="#17191e" stroke-width="2">
+    <line x1="560" y1="312" x2="578" y2="312"/>
+    <line x1="560" y1="322" x2="578" y2="322"/>
+    <line x1="560" y1="352" x2="578" y2="352"/>
+    <line x1="560" y1="362" x2="578" y2="362"/>
+  </g>
+  <!-- Flush Side Button -->
+  <rect x="556" y="424" width="13" height="66" rx="5" fill="#2b2e37" stroke="#555b68" stroke-width="1.2"/>
+
+  <!-- Rugged Rectangular Titanium Watch Case (49mm) -->
+  <rect x="252" y="210" width="296" height="380" rx="62" fill="url(#caseSiyah)" stroke="#555b69" stroke-width="2"/>
+  <!-- Raised Titanium Bezel Lip -->
+  <rect x="266" y="224" width="268" height="352" rx="52" fill="url(#bezelSiyah)" stroke="#3e424c" stroke-width="1.5"/>
+  <!-- Sapphire Flat OLED Display -->
+  <rect x="278" y="236" width="244" height="328" rx="44" fill="#06070a"/>
+
+  <!-- Digital Modular Ultra Watch Face -->
+  <!-- Outer Compass / Seconds Ring -->
+  <rect x="292" y="250" width="216" height="300" rx="34" fill="#090b10" stroke="#1f2937" stroke-width="1.5"/>
+  <!-- Top Elevation / Compass Header -->
+  <text x="400" y="278" text-anchor="middle" fill="#ff7b29" font-family="system-ui, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">41°K · 28°D · 142M</text>
+  <!-- Crisp Digital Time -->
+  <text x="400" y="372" text-anchor="middle" fill="#ffffff" font-family="system-ui, 'Segoe UI', Roboto, sans-serif" font-size="84" font-weight="800" letter-spacing="-2">10:09</text>
+  <text x="400" y="400" text-anchor="middle" fill="#9ca3af" font-family="system-ui, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="600">PERŞEMBE · 17 ARALIK</text>
+
+  <!-- 3 Modular Activity / Telemetry Complications -->
+  <g transform="translate(326, 472)">
+    <circle cx="0" cy="0" r="28" fill="#111827" stroke="#1f2937" stroke-width="4"/>
+    <circle cx="0" cy="0" r="28" fill="none" stroke="#ff6a1a" stroke-width="4" stroke-dasharray="135 176" stroke-linecap="round" transform="rotate(-90)"/>
+    <text x="0" y="5" text-anchor="middle" fill="#f9fafb" font-family="system-ui, sans-serif" font-size="14" font-weight="700">68</text>
+    <text x="0" y="18" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="9" font-weight="600">BPM</text>
+  </g>
+  <g transform="translate(400, 472)">
+    <circle cx="0" cy="0" r="28" fill="#111827" stroke="#1f2937" stroke-width="4"/>
+    <circle cx="0" cy="0" r="28" fill="none" stroke="#22c55e" stroke-width="4" stroke-dasharray="152 176" stroke-linecap="round" transform="rotate(-90)"/>
+    <text x="0" y="5" text-anchor="middle" fill="#f9fafb" font-family="system-ui, sans-serif" font-size="14" font-weight="700">98%</text>
+    <text x="0" y="18" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="9" font-weight="600">PİL</text>
+  </g>
+  <g transform="translate(474, 472)">
+    <circle cx="0" cy="0" r="28" fill="#111827" stroke="#1f2937" stroke-width="4"/>
+    <circle cx="0" cy="0" r="28" fill="none" stroke="#38bdf8" stroke-width="4" stroke-dasharray="110 176" stroke-linecap="round" transform="rotate(-90)"/>
+    <text x="0" y="5" text-anchor="middle" fill="#f9fafb" font-family="system-ui, sans-serif" font-size="14" font-weight="700">0.0m</text>
+    <text x="0" y="18" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="9" font-weight="600">DERİN</text>
+  </g>
+
+  <!-- Flat Sapphire Crystal Glass Sheen -->
+  <polygon points="278,236 445,236 335,564 278,564" fill="url(#glassSheen)"/>
+</svg>

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="ZPhone 16 Pro Çöl Titanyum">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#f5f3ef"/>
+      <stop offset="100%" stop-color="#ece8e1"/>
+    </radialGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1d1d1f" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#1d1d1f" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#1d1d1f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="frameCol" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ebd5c3"/>
+      <stop offset="45%" stop-color="#cfa88c"/>
+      <stop offset="100%" stop-color="#9e7459"/>
+    </linearGradient>
+    <linearGradient id="backCol" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#e3c8b3"/>
+      <stop offset="50%" stop-color="#cda78c"/>
+      <stop offset="100%" stop-color="#b58b6f"/>
+    </linearGradient>
+    <linearGradient id="camBumpCol" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dfc0a8"/>
+      <stop offset="100%" stop-color="#b4896c"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#101826"/>
+      <stop offset="35%" stop-color="#3a2c24"/>
+      <stop offset="70%" stop-color="#9f6d4c"/>
+      <stop offset="100%" stop-color="#1a1d24"/>
+    </linearGradient>
+    <radialGradient id="lensGlass" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#4e79a7"/>
+      <stop offset="35%" stop-color="#182235"/>
+      <stop offset="75%" stop-color="#0a0d14"/>
+      <stop offset="100%" stop-color="#222a3a"/>
+    </radialGradient>
+    <linearGradient id="glassSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.30"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bgGlow)"/>
+  <ellipse cx="400" cy="705" rx="220" ry="26" fill="url(#floorShadow)"/>
+
+  <!-- Front peeking phone (left-behind) -->
+  <g transform="translate(195, 125)">
+    <rect x="0" y="0" width="246" height="528" rx="44" fill="url(#frameCol)"/>
+    <rect x="6" y="6" width="234" height="516" rx="39" fill="#0d0e11"/>
+    <rect x="13" y="13" width="220" height="502" rx="33" fill="url(#screenGrad)"/>
+    <!-- Dynamic Island -->
+    <rect x="91" y="25" width="64" height="18" rx="9" fill="#050507"/>
+    <circle cx="141" cy="34" r="4" fill="#182238"/>
+    <!-- Wallpaper abstract glow -->
+    <ellipse cx="115" cy="240" rx="85" ry="150" fill="#d99b72" fill-opacity="0.35"/>
+    <ellipse cx="145" cy="310" rx="70" ry="110" fill="#f3cbb0" fill-opacity="0.22"/>
+    <polygon points="13,13 185,13 85,515 13,515" fill="url(#glassSheen)"/>
+  </g>
+
+  <!-- Main Back Phone (right-front) -->
+  <g transform="translate(328, 102)">
+    <!-- Side buttons -->
+    <rect x="-4" y="112" width="5" height="32" rx="2.5" fill="#b4896c"/>
+    <rect x="-4" y="164" width="5" height="52" rx="2.5" fill="#b4896c"/>
+    <rect x="-4" y="228" width="5" height="52" rx="2.5" fill="#b4896c"/>
+    <rect x="267" y="182" width="5" height="74" rx="2.5" fill="#b4896c"/>
+
+    <!-- Titanium Chassis -->
+    <rect x="0" y="0" width="268" height="568" rx="48" fill="url(#frameCol)"/>
+    <rect x="5" y="5" width="258" height="558" rx="44" fill="url(#backCol)"/>
+    <rect x="6" y="6" width="256" height="556" rx="43" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1.5"/>
+
+    <!-- Pro Camera Plateau -->
+    <rect x="22" y="22" width="136" height="142" rx="30" fill="url(#camBumpCol)" stroke="#a3785c" stroke-width="1.5"/>
+    <rect x="24" y="24" width="132" height="138" rx="28" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
+
+    <!-- Lens 1 (Top Left) -->
+    <circle cx="58" cy="58" r="24" fill="#9a7257"/>
+    <circle cx="58" cy="58" r="21" fill="#17191f"/>
+    <circle cx="58" cy="58" r="14" fill="url(#lensGlass)"/>
+    <circle cx="53" cy="53" r="4" fill="#8ab8ff" fill-opacity="0.55"/>
+
+    <!-- Lens 2 (Bottom Left) -->
+    <circle cx="58" cy="126" r="24" fill="#9a7257"/>
+    <circle cx="58" cy="126" r="21" fill="#17191f"/>
+    <circle cx="58" cy="126" r="14" fill="url(#lensGlass)"/>
+    <circle cx="53" cy="121" r="4" fill="#8ab8ff" fill-opacity="0.55"/>
+
+    <!-- Lens 3 (Middle Right) -->
+    <circle cx="122" cy="92" r="24" fill="#9a7257"/>
+    <circle cx="122" cy="92" r="21" fill="#17191f"/>
+    <circle cx="122" cy="92" r="14" fill="url(#lensGlass)"/>
+    <circle cx="117" cy="87" r="4" fill="#8ab8ff" fill-opacity="0.55"/>
+
+    <!-- Flash & LiDAR -->
+    <circle cx="122" cy="46" r="9.5" fill="#f7eedb" stroke="#b69074" stroke-width="1.5"/>
+    <circle cx="122" cy="138" r="9" fill="#1c1e24"/>
+    <circle cx="144" cy="138" r="2.2" fill="#5e4332"/>
+
+    <!-- Minimalist ZDES Brand Mark (geometric hexagon emblem) -->
+    <g transform="translate(134, 295)">
+      <polygon points="0,-24 21,-12 21,12 0,24 -21,12 -21,-12" fill="none" stroke="#8a6248" stroke-width="3" stroke-opacity="0.65"/>
+      <polygon points="0,-11 10,-5.5 10,5.5 0,11 -10,5.5 -10,-5.5" fill="#8a6248" fill-opacity="0.55"/>
+    </g>
+  </g>
+</svg>

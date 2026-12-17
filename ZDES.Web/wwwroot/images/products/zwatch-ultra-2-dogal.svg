@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="ZWatch Ultra Titanyum Doğal">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#f3f3f1"/>
+      <stop offset="100%" stop-color="#e7e5e0"/>
+    </radialGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1d1d1f" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#1d1d1f" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#1d1d1f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bandDogal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="50%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#334155"/>
+    </linearGradient>
+    <linearGradient id="caseDogal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d2cec4"/>
+      <stop offset="45%" stop-color="#aba69c"/>
+      <stop offset="100%" stop-color="#7c776e"/>
+    </linearGradient>
+    <linearGradient id="bezelDogal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#dad6cd"/>
+      <stop offset="100%" stop-color="#969187"/>
+    </linearGradient>
+    <linearGradient id="glassSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bgGlow)"/>
+  <ellipse cx="400" cy="722" rx="165" ry="22" fill="url(#floorShadow)"/>
+
+  <!-- Top Strap -->
+  <g>
+    <path d="M312,86 Q400,72 488,86 L496,210 L304,210 Z" fill="url(#bandDogal)" stroke="#334155" stroke-width="1.5"/>
+    <g stroke="#94a3b8" stroke-width="3" stroke-linecap="round" stroke-opacity="0.6">
+      <line x1="316" y1="108" x2="484" y2="108"/>
+      <line x1="314" y1="128" x2="486" y2="128"/>
+      <line x1="312" y1="148" x2="488" y2="148"/>
+      <line x1="310" y1="168" x2="490" y2="168"/>
+      <line x1="308" y1="188" x2="492" y2="188"/>
+    </g>
+    <rect x="306" y="196" width="188" height="22" rx="6" fill="#a8a399" stroke="#7c776e" stroke-width="1"/>
+  </g>
+
+  <!-- Bottom Strap -->
+  <g>
+    <path d="M304,590 L496,590 L488,698 Q400,714 312,698 Z" fill="url(#bandDogal)" stroke="#334155" stroke-width="1.5"/>
+    <g stroke="#94a3b8" stroke-width="3" stroke-linecap="round" stroke-opacity="0.6">
+      <line x1="308" y1="612" x2="492" y2="612"/>
+      <line x1="310" y1="632" x2="490" y2="632"/>
+      <line x1="312" y1="652" x2="488" y2="652"/>
+      <line x1="314" y1="672" x2="486" y2="672"/>
+      <line x1="316" y1="690" x2="484" y2="690"/>
+    </g>
+    <rect x="306" y="582" width="188" height="22" rx="6" fill="#a8a399" stroke="#7c776e" stroke-width="1"/>
+    <rect x="368" y="646" width="64" height="14" rx="5" fill="#b8b3a8" stroke="#7c776e" stroke-width="2"/>
+  </g>
+
+  <!-- Action Button -->
+  <rect x="242" y="348" width="14" height="84" rx="6" fill="#ff6a1a" stroke="#c84b08" stroke-width="1.5"/>
+
+  <!-- Side Guard & Digital Crown -->
+  <path d="M538,272 L560,282 Q572,288 572,306 L572,488 Q572,504 560,510 L538,518 Z" fill="#a49f95" stroke="#7d786f" stroke-width="1.2"/>
+  <rect x="556" y="302" width="24" height="72" rx="8" fill="#beb9ae" stroke="#7d786f" stroke-width="1.5"/>
+  <rect x="556" y="333" width="24" height="9" fill="#ff6a1a"/>
+  <g stroke="#6c675e" stroke-width="2">
+    <line x1="560" y1="312" x2="578" y2="312"/>
+    <line x1="560" y1="322" x2="578" y2="322"/>
+    <line x1="560" y1="352" x2="578" y2="352"/>
+    <line x1="560" y1="362" x2="578" y2="362"/>
+  </g>
+  <rect x="556" y="424" width="13" height="66" rx="5" fill="#b4afa4" stroke="#7d786f" stroke-width="1.2"/>
+
+  <!-- Titanium Case -->
+  <rect x="252" y="210" width="296" height="380" rx="62" fill="url(#caseDogal)" stroke="#858077" stroke-width="2"/>
+  <rect x="266" y="224" width="268" height="352" rx="52" fill="url(#bezelDogal)" stroke="#8f8a80" stroke-width="1.5"/>
+  <rect x="278" y="236" width="244" height="328" rx="44" fill="#06070a"/>
+
+  <!-- Digital Modular Face -->
+  <rect x="292" y="250" width="216" height="300" rx="34" fill="#0b0e14" stroke="#1f2937" stroke-width="1.5"/>
+  <text x="400" y="278" text-anchor="middle" fill="#ff7b29" font-family="system-ui, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" letter-spacing="1.5">41°K · 28°D · 142M</text>
+  <text x="400" y="372" text-anchor="middle" fill="#ffffff" font-family="system-ui, 'Segoe UI', Roboto, sans-serif" font-size="84" font-weight="800" letter-spacing="-2">10:09</text>
+  <text x="400" y="400" text-anchor="middle" fill="#9ca3af" font-family="system-ui, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="600">PERŞEMBE · 17 ARALIK</text>
+
+  <g transform="translate(326, 472)">
+    <circle cx="0" cy="0" r="28" fill="#111827" stroke="#1f2937" stroke-width="4"/>
+    <circle cx="0" cy="0" r="28" fill="none" stroke="#ff6a1a" stroke-width="4" stroke-dasharray="135 176" stroke-linecap="round" transform="rotate(-90)"/>
+    <text x="0" y="5" text-anchor="middle" fill="#f9fafb" font-family="system-ui, sans-serif" font-size="14" font-weight="700">68</text>
+    <text x="0" y="18" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="9" font-weight="600">BPM</text>
+  </g>
+  <g transform="translate(400, 472)">
+    <circle cx="0" cy="0" r="28" fill="#111827" stroke="#1f2937" stroke-width="4"/>
+    <circle cx="0" cy="0" r="28" fill="none" stroke="#22c55e" stroke-width="4" stroke-dasharray="152 176" stroke-linecap="round" transform="rotate(-90)"/>
+    <text x="0" y="5" text-anchor="middle" fill="#f9fafb" font-family="system-ui, sans-serif" font-size="14" font-weight="700">98%</text>
+    <text x="0" y="18" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="9" font-weight="600">PİL</text>
+  </g>
+  <g transform="translate(474, 472)">
+    <circle cx="0" cy="0" r="28" fill="#111827" stroke="#1f2937" stroke-width="4"/>
+    <circle cx="0" cy="0" r="28" fill="none" stroke="#38bdf8" stroke-width="4" stroke-dasharray="110 176" stroke-linecap="round" transform="rotate(-90)"/>
+    <text x="0" y="5" text-anchor="middle" fill="#f9fafb" font-family="system-ui, sans-serif" font-size="14" font-weight="700">0.0m</text>
+    <text x="0" y="18" text-anchor="middle" fill="#9ca3af" font-family="system-ui, sans-serif" font-size="9" font-weight="600">DERİN</text>
+  </g>
+
+  <polygon points="278,236 445,236 335,564 278,564" fill="url(#glassSheen)"/>
+</svg>

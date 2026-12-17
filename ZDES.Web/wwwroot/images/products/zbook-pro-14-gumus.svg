@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="ZBook Pro 14 inç Gümüş">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#f3f4f6"/>
+      <stop offset="100%" stop-color="#e5e7eb"/>
+    </radialGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#111216" stop-opacity="0.24"/>
+      <stop offset="65%" stop-color="#111216" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#111216" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lidSilver" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f6f8"/>
+      <stop offset="50%" stop-color="#d4d7dd"/>
+      <stop offset="100%" stop-color="#b4b9c2"/>
+    </linearGradient>
+    <linearGradient id="deckSilver" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#eaecf0"/>
+      <stop offset="50%" stop-color="#d5d8de"/>
+      <stop offset="100%" stop-color="#c2c6ce"/>
+    </linearGradient>
+    <linearGradient id="frontEdgeSilver" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#afb4bd"/>
+      <stop offset="20%" stop-color="#eaecf0"/>
+      <stop offset="50%" stop-color="#c7ccd4"/>
+      <stop offset="80%" stop-color="#eaecf0"/>
+      <stop offset="100%" stop-color="#afb4bd"/>
+    </linearGradient>
+    <linearGradient id="proDisplay" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="40%" stop-color="#1e3a8a"/>
+      <stop offset="75%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="glassSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bgGlow)"/>
+  <ellipse cx="400" cy="635" rx="310" ry="30" fill="url(#floorShadow)"/>
+
+  <rect x="130" y="165" width="540" height="340" rx="18" fill="url(#lidSilver)" stroke="#aeb4be" stroke-width="1.5"/>
+  <rect x="136" y="171" width="528" height="328" rx="14" fill="#0d0e12"/>
+  <rect x="148" y="183" width="504" height="304" rx="8" fill="url(#proDisplay)"/>
+  <path d="M148,410 C250,280 420,440 652,240 L652,487 L148,487 Z" fill="#7dd3fc" fill-opacity="0.24"/>
+  <path d="M148,450 C310,330 470,470 652,320 L652,487 L148,487 Z" fill="#818cf8" fill-opacity="0.28"/>
+  <path d="M366,183 L434,183 L430,198 Q428,202 423,202 L377,202 Q372,202 370,198 Z" fill="#0d0e12"/>
+  <circle cx="400" cy="192" r="3" fill="#1e293b"/>
+  <polygon points="148,183 410,183 260,487 148,487" fill="url(#glassSheen)"/>
+
+  <rect x="165" y="497" width="470" height="10" rx="4" fill="#202227"/>
+
+  <polygon points="130,505 670,505 745,595 55,595" fill="url(#deckSilver)" stroke="#b3b8c2" stroke-width="1"/>
+  <polygon points="175,516 625,516 655,556 145,556" fill="#babec6" stroke="#9fa4ae" stroke-width="1"/>
+  <g fill="#1c1e24" stroke="#0d0e12" stroke-width="0.6">
+    <rect x="178" y="520" width="444" height="6" rx="1.5"/>
+    <rect x="171" y="528" width="458" height="7" rx="1.5"/>
+    <rect x="163" y="537" width="474" height="7" rx="1.5"/>
+    <rect x="155" y="546" width="490" height="7" rx="1.5"/>
+  </g>
+  <rect x="605" y="520" width="16" height="6" rx="2" fill="#292c34" stroke="#646a76" stroke-width="0.8"/>
+
+  <polygon points="315,562 485,562 496,588 304,588" fill="#c7ccd4" stroke="#a6acb6" stroke-width="1"/>
+
+  <path d="M55,595 L745,595 L736,612 Q732,616 720,616 L80,616 Q68,616 64,612 Z" fill="url(#frontEdgeSilver)"/>
+  <path d="M352,595 L448,595 L442,603 Q440,605 435,605 L365,605 Q360,605 358,603 Z" fill="#8f95a0"/>
+</svg>

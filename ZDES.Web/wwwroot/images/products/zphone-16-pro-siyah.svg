@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="ZPhone 16 Pro Siyah Titanyum">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#f2f3f5"/>
+      <stop offset="100%" stop-color="#e5e7eb"/>
+    </radialGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#090a0d" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#090a0d" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#090a0d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="frameBlk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#484b53"/>
+      <stop offset="45%" stop-color="#22242a"/>
+      <stop offset="100%" stop-color="#0e0f13"/>
+    </linearGradient>
+    <linearGradient id="backBlk" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#353840"/>
+      <stop offset="50%" stop-color="#202228"/>
+      <stop offset="100%" stop-color="#141519"/>
+    </linearGradient>
+    <linearGradient id="camBumpBlk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2f3239"/>
+      <stop offset="100%" stop-color="#16181d"/>
+    </linearGradient>
+    <linearGradient id="screenGrad" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#070a12"/>
+      <stop offset="45%" stop-color="#1b263b"/>
+      <stop offset="80%" stop-color="#3b4d6b"/>
+      <stop offset="100%" stop-color="#090c14"/>
+    </linearGradient>
+    <radialGradient id="lensGlass" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#5d86b4"/>
+      <stop offset="35%" stop-color="#182235"/>
+      <stop offset="75%" stop-color="#080a0f"/>
+      <stop offset="100%" stop-color="#222a3a"/>
+    </radialGradient>
+    <linearGradient id="glassSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bgGlow)"/>
+  <ellipse cx="400" cy="705" rx="220" ry="26" fill="url(#floorShadow)"/>
+
+  <g transform="translate(195, 125)">
+    <rect x="0" y="0" width="246" height="528" rx="44" fill="url(#frameBlk)"/>
+    <rect x="6" y="6" width="234" height="516" rx="39" fill="#07080a"/>
+    <rect x="13" y="13" width="220" height="502" rx="33" fill="url(#screenGrad)"/>
+    <rect x="91" y="25" width="64" height="18" rx="9" fill="#020305"/>
+    <circle cx="141" cy="34" r="4" fill="#182238"/>
+    <ellipse cx="115" cy="240" rx="85" ry="150" fill="#4f6d9a" fill-opacity="0.32"/>
+    <polygon points="13,13 185,13 85,515 13,515" fill="url(#glassSheen)"/>
+  </g>
+
+  <g transform="translate(328, 102)">
+    <rect x="-4" y="112" width="5" height="32" rx="2.5" fill="#2a2d34"/>
+    <rect x="-4" y="164" width="5" height="52" rx="2.5" fill="#2a2d34"/>
+    <rect x="-4" y="228" width="5" height="52" rx="2.5" fill="#2a2d34"/>
+    <rect x="267" y="182" width="5" height="74" rx="2.5" fill="#2a2d34"/>
+
+    <rect x="0" y="0" width="268" height="568" rx="48" fill="url(#frameBlk)"/>
+    <rect x="5" y="5" width="258" height="558" rx="44" fill="url(#backBlk)"/>
+    <rect x="6" y="6" width="256" height="556" rx="43" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.2"/>
+
+    <rect x="22" y="22" width="136" height="142" rx="30" fill="url(#camBumpBlk)" stroke="#3e424b" stroke-width="1.2"/>
+    <circle cx="58" cy="58" r="24" fill="#32353d"/>
+    <circle cx="58" cy="58" r="21" fill="#0d0e12"/>
+    <circle cx="58" cy="58" r="14" fill="url(#lensGlass)"/>
+    <circle cx="53" cy="53" r="4" fill="#8ab8ff" fill-opacity="0.55"/>
+
+    <circle cx="58" cy="126" r="24" fill="#32353d"/>
+    <circle cx="58" cy="126" r="21" fill="#0d0e12"/>
+    <circle cx="58" cy="126" r="14" fill="url(#lensGlass)"/>
+    <circle cx="53" cy="121" r="4" fill="#8ab8ff" fill-opacity="0.55"/>
+
+    <circle cx="122" cy="92" r="24" fill="#32353d"/>
+    <circle cx="122" cy="92" r="21" fill="#0d0e12"/>
+    <circle cx="122" cy="92" r="14" fill="url(#lensGlass)"/>
+    <circle cx="117" cy="87" r="4" fill="#8ab8ff" fill-opacity="0.55"/>
+
+    <circle cx="122" cy="46" r="9.5" fill="#f7eedb" stroke="#3e424b" stroke-width="1.5"/>
+    <circle cx="122" cy="138" r="9" fill="#0b0c10" stroke="#2d3038" stroke-width="1"/>
+    <circle cx="144" cy="138" r="2.2" fill="#464a54"/>
+
+    <g transform="translate(134, 295)">
+      <polygon points="0,-24 21,-12 21,12 0,24 -21,12 -21,-12" fill="none" stroke="#646975" stroke-width="3" stroke-opacity="0.7"/>
+      <polygon points="0,-11 10,-5.5 10,5.5 0,11 -10,5.5 -10,-5.5" fill="#646975" fill-opacity="0.55"/>
+    </g>
+  </g>
+</svg>

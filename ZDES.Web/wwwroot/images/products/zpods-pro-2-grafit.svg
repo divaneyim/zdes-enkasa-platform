@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="ZPods Pro USB-C Grafit">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="70%" stop-color="#f2f3f5"/>
+      <stop offset="100%" stop-color="#e4e6eb"/>
+    </radialGradient>
+    <radialGradient id="floorShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#090a0d" stop-opacity="0.28"/>
+      <stop offset="65%" stop-color="#090a0d" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#090a0d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="caseGraphite" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#484d58"/>
+      <stop offset="55%" stop-color="#292c34"/>
+      <stop offset="100%" stop-color="#17191f"/>
+    </linearGradient>
+    <linearGradient id="lidInsideG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#353842"/>
+      <stop offset="100%" stop-color="#1d1f25"/>
+    </linearGradient>
+    <linearGradient id="budGraphite" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f5460"/>
+      <stop offset="60%" stop-color="#2b2e36"/>
+      <stop offset="100%" stop-color="#17191e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bgGlow)"/>
+  <ellipse cx="325" cy="642" rx="195" ry="26" fill="url(#floorShadow)"/>
+  <ellipse cx="565" cy="642" rx="115" ry="20" fill="url(#floorShadow)"/>
+
+  <g transform="translate(135, 190)">
+    <path d="M20,145 Q20,18 190,18 Q360,18 360,145 L348,165 L32,165 Z" fill="url(#caseGraphite)" stroke="#585e6b" stroke-width="2"/>
+    <path d="M38,145 Q38,38 190,38 Q342,38 342,145 Z" fill="url(#lidInsideG)" stroke="#484d58" stroke-width="1"/>
+    <rect x="34" y="138" width="312" height="32" rx="14" fill="#17191e"/>
+    <ellipse cx="122" cy="150" rx="44" ry="12" fill="#0d0e12"/>
+    <ellipse cx="258" cy="150" rx="44" ry="12" fill="#0d0e12"/>
+    <rect x="130" y="148" width="120" height="12" rx="5" fill="#636978" stroke="#3c404a" stroke-width="1"/>
+
+    <rect x="12" y="152" width="356" height="278" rx="76" fill="url(#caseGraphite)" stroke="#4c515d" stroke-width="2"/>
+    <rect x="18" y="158" width="344" height="266" rx="72" fill="none" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+    <line x1="22" y1="168" x2="358" y2="168" stroke="#15171c" stroke-width="2"/>
+    <circle cx="190" cy="242" r="5" fill="#22c55e"/>
+    <circle cx="190" cy="242" r="9" fill="#22c55e" fill-opacity="0.24"/>
+    <rect x="166" y="423" width="48" height="8" rx="4" fill="#0f1116" stroke="#5c6270" stroke-width="1.5"/>
+  </g>
+
+  <g transform="translate(495, 368)">
+    <rect x="34" y="54" width="24" height="145" rx="12" fill="url(#budGraphite)" stroke="#555b68" stroke-width="1.5"/>
+    <rect x="34" y="184" width="24" height="14" rx="7" fill="#6d7382"/>
+    <rect x="37" y="110" width="4" height="24" rx="2" fill="#17191e"/>
+    <ellipse cx="42" cy="48" rx="42" ry="38" fill="url(#budGraphite)" stroke="#555b68" stroke-width="1.5"/>
+    <ellipse cx="52" cy="46" rx="12" ry="18" fill="#0e1014"/>
+    <path d="M8,36 Q-18,48 8,68 Q22,68 24,48 Q22,32 8,36 Z" fill="#262932" stroke="#474c57" stroke-width="1.5"/>
+  </g>
+
+  <g transform="translate(588, 396)">
+    <rect x="28" y="54" width="24" height="145" rx="12" fill="url(#budGraphite)" stroke="#555b68" stroke-width="1.5"/>
+    <rect x="28" y="184" width="24" height="14" rx="7" fill="#6d7382"/>
+    <rect x="44" y="110" width="4" height="24" rx="2" fill="#17191e"/>
+    <ellipse cx="44" cy="48" rx="42" ry="38" fill="url(#budGraphite)" stroke="#555b68" stroke-width="1.5"/>
+    <ellipse cx="34" cy="46" rx="12" ry="18" fill="#0e1014"/>
+    <path d="M78,36 Q104,48 78,68 Q64,68 62,48 Q64,32 78,36 Z" fill="#262932" stroke="#474c57" stroke-width="1.5"/>
+  </g>
+</svg>

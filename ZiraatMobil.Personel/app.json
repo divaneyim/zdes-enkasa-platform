@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Enkasa Şube",
+    "slug": "enkasa-sube",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#065F46"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#065F46"
+      }
+    }
+  }
+}
